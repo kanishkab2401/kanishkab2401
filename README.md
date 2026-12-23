@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Kanishka 👋
 
-<!--
-**kanishkab2401/kanishkab2401** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science student passionate about backend development. I enjoy building projects that solve real problems, and I'm currently looking for entry-level software engineering opportunities.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Python, JavaScript, C++, SQL, HTML, CSS
+**Frameworks:** FastAPI, React.js
+**Tools:** Git, GitHub, Docker, VS Code
+
+## 🚀 Featured Projects
+
+- **[Project Name]** — one line on what it does and the tech used
+- **[Project Name]** — one line on what it does and the tech used
+- **[Project Name]** — one line on what it does and the tech used
+
+## 📫 Reach Me
+
+- LinkedIn: https://www.linkedin.com/in/kanishkabhatia2401/
+- Email: kanishka.bhatia2401@gmail.com
